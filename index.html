@@ -5,15 +5,52 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width,initial-scale=1" name="viewport"/>
 <title>株式会社epiphany</title>
-
 <style>
 @media (min-width: 769px) {
-  .hero {
-    min-height: 600px !important;
-    height: 600px !important;
+  #top.hero {
+    display: block !important;
+    height: auto !important;
+    min-height: 0 !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    overflow: hidden !important;
+  }
+
+  #top.hero .cloud-opening-stage {
+    display: none !important;
+  }
+
+  #top.hero .life-gallery {
+    width: 100% !important;
+    max-width: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow: hidden !important;
+  }
+
+  #top.hero .life-gallery-track {
+    display: flex !important;
+    width: max-content !important;
+    gap: 12px !important;
+    animation: desktop-scroll 20s linear infinite !important;
+  }
+
+  #top.hero .life-gallery-track img {
+    display: block !important;
+    flex: 0 0 auto !important;
+    width: max(300px, calc(20vw - 12px)) !important;
+    height: clamp(205px, 16vw, 320px) !important;
+    object-fit: cover !important;
+  }
+
+  @keyframes desktop-scroll {
+    to {
+      transform: translateX(calc(-50% - 6px));
+    }
   }
 }
-</style><link href="styles.css" rel="stylesheet"/></head>
+</style>
+<link href="styles.css" rel="stylesheet"/></head>
 <body><div class="fixed-logo-watermark"></div>
 <header><a class="logo brand-lockup" href="#top"><span class="top-script-logo">epiphany</span></a><nav class="nav">
 <a href="#about">ABOUT<span>私たちについて</span></a><a href="#message">MESSAGE<span>代表メッセージ</span></a><a href="#member">MEMBER<span>スタッフ紹介</span></a><a href="#business">BUSINESS<span>事業内容</span></a><a href="#recruit">RECRUIT<span>採用情報</span></a><a href="#company">COMPANY<span>会社概要</span></a><a href="#contact">CONTACT<span>お問い合わせ</span></a>
